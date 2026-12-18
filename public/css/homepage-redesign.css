@@ -1,0 +1,116 @@
+/*
+ * Auto Logbook SA marketing homepage only.
+ * All selectors are scoped to the opt-in landing-page class added by the
+ * presentation script. No styles are applied to the generator or payment pages.
+ */
+body.landing-page.als-home {
+  --als-navy: #112c42;
+  --als-teal: #096d7b;
+  --als-dark-teal: #07525e;
+  --als-pale: #eaf7f8;
+  --als-line: #d7e5e8;
+  --als-muted: #526373;
+}
+.als-home .site-header-landing {background: var(--als-teal);}
+.als-home .site-nav .als-nav-cta {
+  display: inline-flex; align-items:center; justify-content:center;
+  padding: .7rem 1rem; border-radius: 8px; background: white;
+  color: var(--als-dark-teal); font-weight: 700; text-decoration: none;
+}
+.als-home .site-nav .als-nav-cta:hover {color: var(--als-navy); background: var(--als-pale);}
+.als-home .hero.als-hero {
+  padding: clamp(2.5rem, 5vw, 5.5rem) 0;
+  background: linear-gradient(120deg, #fff 53%, #e1f5f5 53%, #f3fbfb 100%);
+  text-align: left;
+}
+.als-home .als-hero .hero-inner {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 4.25rem);
+  align-items:center; text-align:left;
+}
+.als-home .als-hero .hero-content {max-width: 100%; margin: 0;}
+.als-home .als-hero h1 {
+  color:var(--als-navy); font-size:clamp(2.25rem, 4.6vw, 4.4rem);
+  font-weight: 800; letter-spacing:-.045em; line-height:1.035;
+  margin:0 0 1.25rem;
+}
+.als-home .als-hero .als-lede {color:var(--als-muted); font-size:clamp(1.05rem,1.5vw,1.25rem); line-height:1.55; margin:0 0 1.5rem;}
+.als-home .als-price {display:flex; flex-wrap:wrap; gap:.4rem .8rem; align-items:baseline; margin:0; color:var(--als-dark-teal);}
+.als-home .als-price-value {font-size:clamp(3rem,5vw,4.5rem); font-weight:800; letter-spacing:-.045em; line-height:1;}
+.als-home .als-price-unit {font-size:1.15rem; font-weight:600;}
+.als-home .als-price-note {font-size:1rem;color:var(--als-muted); margin:.5rem 0 1.4rem;}
+.als-home .als-actions {display:flex; flex-wrap:wrap; gap:.75rem; align-items:center;}
+.als-home .als-action {
+  display:inline-flex; min-height:48px; align-items:center; justify-content:center;
+  padding:.8rem 1.25rem; border-radius:8px; text-decoration:none; font-weight:700;
+  font-size:1rem; text-align:center; border:2px solid var(--als-teal); color:var(--als-teal); background:#fff;
+}
+.als-home .als-action:hover {background:var(--als-pale);}
+.als-home .als-action-primary {background:var(--als-teal); color:white;}
+.als-home .als-action-primary:hover {background:var(--als-dark-teal);color:white;border-color:var(--als-dark-teal);}
+.als-home .als-action:focus-visible,.als-home .als-nav-cta:focus-visible,.als-home .als-preview-link:focus-visible {
+  outline:3px solid #eeb34b; outline-offset:3px;
+}
+.als-home .als-preview {
+  min-width:0; margin:0; background:white; border:1px solid var(--als-line);
+  padding:clamp(1rem,2vw,1.6rem); border-radius:16px; box-shadow:0 18px 40px rgba(17,44,66,.13);
+}
+.als-home .als-preview-title {display:flex; align-items:center; gap:.7rem; flex-wrap:wrap; margin-bottom:1.1rem;}
+.als-home .als-file-icon {display:grid; place-items:center; width:36px;height:36px;border-radius:8px;background:#e1f1e8;color:#177143;font-weight:800;}
+.als-home .als-preview h2 {font-size:clamp(1.1rem,1.8vw,1.45rem); color:var(--als-navy); margin:0; flex:1 1 12rem;}
+.als-home .als-preview-label {font-size:.85rem;color:var(--als-muted); background:#f0f5f5; padding:.3rem .65rem;border-radius:5px;}
+.als-home .als-table-wrap {overflow-x:auto; border:1px solid var(--als-line);border-radius:7px;}
+.als-home .als-table {width:100%;margin:0;border-collapse:collapse; font-size:.9rem; text-align:left; color:var(--als-navy);}
+.als-home .als-table th {background:var(--als-teal);color:white; font-weight:600; white-space:nowrap;}
+.als-home .als-table th,.als-home .als-table td {padding:.7rem .6rem; border-bottom:1px solid var(--als-line);}
+.als-home .als-table tr:last-child td {border-bottom:0;}
+.als-home .als-table tbody tr:nth-child(even) {background:#f4f8f9;}
+.als-home .als-table td:last-child,.als-home .als-table th:last-child {text-align:right;white-space:nowrap;}
+.als-home .als-summary-title {font-size:1rem;font-weight:700;color:var(--als-navy);margin:1.1rem 0 .55rem;}
+.als-home .als-summary {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:0;}
+.als-home .als-summary div {background:var(--als-pale);padding:.65rem;border-radius:6px;}
+.als-home .als-summary dt {font-size:.85rem;color:var(--als-muted);margin:0 0 .25rem;}
+.als-home .als-summary dd {font-size:1rem;font-weight:700;color:var(--als-navy);margin:0;}
+.als-home .als-preview-link {display:inline-block;margin-top:1rem;color:var(--als-dark-teal);font-weight:650;text-decoration:underline;}
+.als-home .als-benefit-strip {background:#f4f8f9; border-block:1px solid var(--als-line); padding:1rem 0;}
+.als-home .als-benefit-list {margin:0 auto; padding:0 1rem; max-width:1140px;display:grid;grid-template-columns:repeat(3,1fr); list-style:none;}
+.als-home .als-benefit-list li {display:flex;align-items:center;justify-content:center;gap:.6rem;font-size:1rem;font-weight:650;color:var(--als-navy);padding:.6rem;}
+.als-home .als-benefit-list li+li {border-left:1px solid var(--als-line);}
+.als-home .als-benefit-list .als-check {font-weight:800;color:var(--als-teal);}
+.als-home #how-it-works {padding-top:clamp(2.25rem,5vw,3.75rem);padding-bottom:clamp(2rem,4vw,3rem);}
+.als-home #how-it-works h2 {color:var(--als-navy);}
+.als-home .als-practitioners {max-width:1100px;padding:0 20px;margin:0 auto 2rem;}
+.als-home .als-practitioners-inner {display:flex;align-items:center;justify-content:space-between;gap:1rem; padding:1.5rem clamp(1rem,3vw,2rem); background:var(--als-pale);border-radius:12px;}
+.als-home .als-practitioners h2 {font-size:clamp(1.2rem,2vw,1.5rem);margin:0 0 .3rem;color:var(--als-navy);}
+.als-home .als-practitioners p {font-size:1rem;margin:0;color:var(--als-muted);}
+.als-home .als-credit {color:inherit;font-weight:600;margin:.6rem 0;}
+.als-home .als-no-reviews #reviewsList,.als-home .als-no-reviews h2 {display:none;}
+.als-home #paywallTitle,.als-home #als-demo,.als-home #als-bulk-packages,.als-home #logbook-packages,.als-home #als-practitioners,.als-home #openPractitionerModal,.als-home #templates,.als-home #how-it-works {scroll-margin-top:105px;}
+@media (max-width:1100px) and (min-width:769px) {
+  .als-home .site-header-landing .site-logo {height:32px;}
+  .als-home .site-nav {gap:.7rem;}
+  .als-home .site-header-landing .site-nav a {font-size:.875rem;}
+}
+@media (max-width:900px) {
+  .als-home .hero.als-hero {background:linear-gradient(155deg,#fff 48%,#e1f5f5);}
+  .als-home .als-hero .hero-inner {grid-template-columns:1fr;text-align:left;}
+  .als-home .als-hero .hero-content {max-width:680px;}
+}
+@media (max-width:768px) {
+  .als-home .hero.als-hero {padding:2.3rem 0;text-align:left;}
+  .als-home .als-hero .hero-inner {gap:1.6rem;}
+  .als-home .als-hero h1 {font-size:clamp(2.25rem,9vw,3rem);}
+  .als-home .als-hero .als-lede,.als-home .als-price-note {font-size:1rem;}
+  .als-home .als-price-value {font-size:3.3rem;}
+  .als-home .als-actions {align-items:stretch;}
+  .als-home .als-actions .als-action {flex:1 1 10rem;}
+  .als-home .als-benefit-list {grid-template-columns:1fr;padding:0 1.25rem;}
+  .als-home .als-benefit-list li {justify-content:flex-start;}
+  .als-home .als-benefit-list li+li {border-left:0;border-top:1px solid var(--als-line);}
+  .als-home .als-practitioners-inner {align-items:stretch;flex-direction:column;}
+  .als-home .als-summary {grid-template-columns:1fr;}
+  .als-home .site-nav .als-nav-cta {margin:5px 16px!important;}
+}
+@media (prefers-reduced-motion:reduce) {
+  .als-home {scroll-behavior:auto;}
+}
